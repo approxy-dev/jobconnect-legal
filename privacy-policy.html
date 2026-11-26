@@ -89,8 +89,8 @@
       </tr>
       <tr>
         <td><strong>Files and photos</strong></td>
-        <td>The display name of a resume or company registration document you select, and a local photo reference for your profile.</td>
-        <td>Identify the document on your profile and application. JobConnect does not currently upload the selected files to its servers; the files remain on your device.</td>
+        <td>Resumes, student ID cards, company registration documents, and profile photos you choose to upload.</td>
+        <td>Let companies review your resume, let administrators verify your account, and show your profile photo. Files are stored in private, access-controlled cloud storage, not in the public app package.</td>
       </tr>
       <tr>
         <td><strong>Device and notification data</strong></td>
@@ -122,7 +122,7 @@
 
   <h2>When information is shared</h2>
   <ul>
-    <li><strong>With companies you apply to:</strong> your name, email, mobile number, address, student number, resume file name (if provided), cover letter, and application status are shown to that company so it can review your application.</li>
+    <li><strong>With companies you apply to:</strong> your name, email, mobile number, address, student number, resume file, cover letter, and application status are shown to that company so it can review your application. Your student ID or company registration document is not shared with companies.</li>
     <li><strong>With JobConnect administrators:</strong> authorized administrators can review accounts and job posts for moderation and support.</li>
     <li><strong>With service providers:</strong> Supabase hosts authentication and the database; Google Firebase Cloud Messaging delivers push notifications; Google Gmail SMTP sends transactional email; Google Sign-In is used only if you choose it. These providers process data to deliver the service.</li>
     <li><strong>For legal reasons:</strong> we may disclose information if required by law or to protect users, the service, or the public.</li>
@@ -135,10 +135,10 @@
     <li>In the app: <strong>Profile</strong> (students) or <strong>Settings</strong> (companies) → <strong>Delete account</strong>.</li>
     <li>Without the app: follow the instructions on our <a href="./account-deletion.html">account deletion page</a> or email <a href="mailto:approxydev@gmail.com">approxydev@gmail.com</a>.</li>
   </ul>
-  <p>Deleting your account removes your login, profile, applications, saved jobs, job posts, and notification tokens. Emails already sent cannot be recalled. Encrypted backup copies may remain for a limited period, normally no longer than 30 days. We may retain records where the law requires it or where needed to prevent fraud or resolve a dispute.</p>
+  <p>Deleting your account removes your login, profile, applications, saved jobs, job posts, notification tokens, uploaded resumes, verification documents, and profile photos. Files are removed from private cloud storage as part of the same deletion. Emails already sent cannot be recalled. Encrypted backup copies may remain for a limited period, normally no longer than 30 days. We may retain records where the law requires it or where needed to prevent fraud or resolve a dispute.</p>
 
   <h2>Security</h2>
-  <p>We use HTTPS in transit, row-level security in the database, and server-side secrets that are never shipped in the Android app. Only authorized administrators can access moderation data. No service can guarantee absolute security, so please use a strong, unique password and keep your device protected.</p>
+  <p>We use HTTPS in transit, row-level security in the database, private storage buckets, short-lived signed download links, and server-side secrets that are never shipped in the Android app. Only authorized administrators can access moderation and verification data. No service can guarantee absolute security, so please use a strong, unique password and keep your device protected.</p>
 
   <h2>Children</h2>
   <p>JobConnect is intended for people aged 16 and over. It is not directed to children under 16. If you believe a child under 16 has created an account, contact us and we will delete it.</p>
