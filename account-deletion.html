@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobConnect account deletion</title>
+  <style>
+    :root {
+      --ink: #141a2e;
+      --muted: #5b6478;
+      --navy: #22386b;
+      --red: #c2253f;
+      --paper: #f4f6fa;
+      --line: #e1e5ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 20px;
+    }
+    .mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 22px 0 10px;
+    }
+    h2 {
+      font-size: 20px;
+      line-height: 1.3;
+      margin: 32px 0 10px;
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--ink); }
+    .lede { font-size: 18px; color: var(--ink); }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+    .danger {
+      border-color: rgba(194, 37, 63, 0.35);
+      background: #fbe9ec;
+    }
+    .danger h2 { margin-top: 0; color: var(--red); }
+    .button {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 13px 20px;
+      border-radius: 12px;
+      margin-top: 8px;
+    }
+    .button.danger { background: var(--red); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--navy); }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 40px;
+      padding-top: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><span class="mark">JC</span> JobConnect</div>
+    <h1>Delete your JobConnect account</h1>
+    <p class="lede">You can permanently delete your JobConnect account and its data from inside the Android app, or request deletion from this page if you no longer have the app installed.</p>
+  </header>
+
+  <div class="card">
+    <h2>Delete from the app</h2>
+    <ol>
+      <li>Open JobConnect and sign in.</li>
+      <li>Open <strong>Profile</strong> (students) or <strong>Settings</strong> (companies).</li>
+      <li>Scroll to <strong>Delete account</strong> and tap <strong>Delete my account</strong>.</li>
+      <li>Type <strong>DELETE</strong> and confirm.</li>
+    </ol>
+    <p>The account is deleted immediately. You are signed out and returned to the welcome screen.</p>
+  </div>
+
+  <div class="card danger">
+    <h2>Request deletion without the app</h2>
+    <p>Email us from the address registered to your JobConnect account. We may ask you to confirm ownership before deleting the account.</p>
+    <p><strong>Subject:</strong> JobConnect account deletion request<br>
+      <strong>Include:</strong> your account email, your role (Student or Company), and the words “Please delete my account and all associated data.”</p>
+    <a class="button danger" href="mailto:approxydev@gmail.com?subject=JobConnect%20account%20deletion%20request&amp;body=Please%20delete%20my%20JobConnect%20account%20and%20all%20associated%20data.%0A%0AAccount%20email%3A%20%0ARole%20(Student%20or%20Company)%3A%20%0A">
+      Email a deletion request
+    </a>
+    <p style="margin-top:16px;font-size:14px;">Requests are normally completed within 7 days.</p>
+  </div>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your JobConnect login (Supabase Auth account).</li>
+    <li>Your profile, including name, email, mobile number, address, student number, and company description.</li>
+    <li>Your job applications, saved jobs, job posts, and notification device tokens.</li>
+    <li>Your profile photo reference and document file names stored in the app database.</li>
+  </ul>
+
+  <h2>What may be kept</h2>
+  <ul>
+    <li>Emails already sent to you or to employers cannot be recalled from those inboxes.</li>
+    <li>Encrypted backup copies may remain for a limited period, normally no longer than 30 days, before they are overwritten.</li>
+    <li>Records we must keep to comply with the law, prevent fraud, or resolve a dispute.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <p>Contact <a href="mailto:approxydev@gmail.com">approxydev@gmail.com</a>. JobConnect is published by ApproxyDev.</p>
+
+  <footer>
+    <p>JobConnect · Android app <strong>com.approxydev.jobconnect</strong> · Last updated 26 November 2026.</p>
+  </footer>
+</main>
+</body>
+</html>

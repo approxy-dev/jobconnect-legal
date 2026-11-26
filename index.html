@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobConnect legal</title>
+  <style>
+    :root {
+      --ink: #141a2e;
+      --muted: #5b6478;
+      --navy: #22386b;
+      --red: #c2253f;
+      --paper: #f4f6fa;
+      --line: #e1e5ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 20px 72px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--navy); font-weight: 800; letter-spacing: -0.02em; font-size: 20px;
+    }
+    .mark {
+      width: 36px; height: 36px; border-radius: 11px;
+      background: var(--navy); color: #fff; display: grid; place-items: center; font-size: 16px;
+    }
+    h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.1; letter-spacing: -0.03em; margin: 28px 0 10px; }
+    p { color: var(--muted); }
+    .cards { display: grid; gap: 16px; margin-top: 28px; }
+    a.card {
+      display: block; background: #fff; border: 1px solid var(--line);
+      border-radius: 16px; padding: 22px; text-decoration: none; color: inherit;
+    }
+    a.card:hover { border-color: var(--navy); }
+    a.card strong { display: block; color: var(--navy); font-size: 19px; margin-bottom: 4px; }
+    a.card span { color: var(--muted); font-size: 15px; }
+    footer { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; font-size: 14px; color: var(--muted); }
+    footer a { color: var(--navy); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="mark">JC</span> JobConnect</div>
+  <h1>Legal and account help</h1>
+  <p>JobConnect is published by ApproxyDev. These pages explain how the Android app handles your data and how to delete your account.</p>
+
+  <div class="cards">
+    <a class="card" href="./privacy-policy.html">
+      <strong>Privacy policy</strong>
+      <span>What we collect, why we collect it, who sees it, and how long we keep it.</span>
+    </a>
+    <a class="card" href="./account-deletion.html">
+      <strong>Delete your account</strong>
+      <span>Delete from the app, or request deletion by email if you no longer have the app installed.</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>JobConnect · Android app <strong>com.approxydev.jobconnect</strong> · <a href="mailto:approxydev@gmail.com">approxydev@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
